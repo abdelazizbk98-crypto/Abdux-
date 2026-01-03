@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>خدمة الربح – فرصة حقيقية</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<meta property="og:title" content="خدمة الربح – ابدأ الآن">
+<meta property="og:description" content="فرصة حقيقية للربح مع دعم مباشر عبر واتساب">
+<meta property="og:image" content="https://via.placeholder.com/600x315.png?text=Profit+Service">
+<meta property="og:type" content="website">
+
+<style>
+body {margin:0; font-family:'Cairo',sans-serif; background:#e6f0ff; color:#333; text-align:center;}
+header {background:linear-gradient(135deg,#0a7cff,#009dff); color:white; padding:50px 20px;}
+header h1 {font-size:32px; margin-bottom:10px;}
+header p {font-size:18px; opacity:0.95;}
+.container {padding:20px; max-width:650px; margin:auto;}
+.card {background:white; border-radius:15px; padding:25px; margin:25px 0; box-shadow:0 10px 25px rgba(0,0,0,0.15);}
+.card h2 {color:#0a7cff; margin-bottom:15px;}
+.card p {line-height:1.6;}
+.btn {display:block; margin-top:20px; padding:18px; background:#0a7cff; color:white; text-decoration:none; border-radius:35px; font-size:20px; font-weight:bold;}
+.btn:hover {background:#055ecb;}
+.article {text-align:right; margin:20px 0; padding:20px; background:#fff; border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.1);}
+.article img {width:100%; border-radius:15px; margin-bottom:15px;}
+.article h3 {color:#0a7cff; margin-bottom:10px;}
+footer {font-size:13px; color:#777; margin:30px 0;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>💙 خدمة الربح</h1>
+<p>ابدأ طريقك نحو الربح بخطوات واضحة وآمنة</p>
+</header>
+
+<div class="container">
+
+<!-- زر واتساب -->
+<div class="card">
+<p>✔ دعم مباشر<br>✔ شرح مبسّط<br>✔ مناسب للمبتدئين</p>
+<a class="btn" href="https://wa.me/212684820737">📲 تواصل عبر واتساب الآن</a>
+</div>
+
+<!-- مكان إعلان AdSense -->
+<div class="card">
+<p>💡 إعلانك هنا (انسخ كود AdSense وضعه هنا)</p>
+</div>
+
+<!-- مقالات حقيقية مع صور -->
+<div class="article">
+<img src="https://via.placeholder.com/600x250.png?text=طرق+الربح" alt="طرق الربح">
+<h3>مقالة 1: طرق الربح من الإنترنت</h3>
+<p>يمكنك الربح عبر الإنترنت عن طريق العمل الحر، إنشاء محتوى، التسويق بالعمولة، وبيع منتجاتك الخاصة. التركيز على مهارة محددة يزيد فرص النجاح.</p>
+</div>
+
+<div class="article">
+<img src="https://via.placeholder.com/600x250.png?text=نصائح+للمبتدئين" alt="نصائح للمبتدئين">
+<h3>مقالة 2: نصائح للمبتدئين</h3>
+<p>ابدأ بتعلم الأساسيات أولًا، ضع أهداف واضحة، ولا تقع في وعود الربح السريع. التعلم والصبر هما طريقك للربح الحقيقي.</p>
+</div>
+
+<div class="article">
+<img src="https://via.placeholder.com/600x250.png?text=زيادة+فرصك" alt="زيادة فرصك">
+<h3>مقالة 3: زيادة فرصك للربح</h3>
+<p>شارك محتوى مفيد، تواصل مع خبراء، واستثمر وقتك في مهارات جديدة. كل خطوة صغيرة تزيد فرصك لتحقيق دخل مستمر.</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
